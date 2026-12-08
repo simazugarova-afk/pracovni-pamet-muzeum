@@ -1,0 +1,37 @@
+name: Časově omezené stažení muzejního balíčku
+on:
+  schedule:
+    - cron: '0,7,17 17 10 12 *'
+    - cron: '0,7,17 19 11 12 *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: muzeum-release-window
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Zpřístupnit nebo odebrat balíček
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=skoleni-2026-12
+          asset=muzeum-breclav-pracovni-pamet-chatgpt.zip
+          opens=$(date -u -d '2026-12-10 17:00:00Z' +%s)
+          closes=$(date -u -d '2026-12-11 19:00:00Z' +%s)
+          now=$(date -u +%s)
+          (( now >= opens )) || exit 0
+          data=$(gh release view "$tag" --json isDraft,assets)
+          match=$(jq -rc --arg asset "$asset" '.assets | map(select(.name == $asset)) | .[0] // empty' <<< "$data")
+          if (( now < closes )); then
+            [[ -n "$match" ]] || { echo 'Chybí schválený ZIP v konceptu vydání.' >&2; exit 1; }
+            [[ "$(jq -r .isDraft <<< "$data")" == false ]] || gh release edit "$tag" --draft=false
+          elif [[ -n "$match" ]]; then
+            gh release delete-asset "$tag" "$asset" --yes
+            gh release view "$tag" --json assets --jq '.assets[].name' | awk -v asset="$asset" '$0==asset {found=1} END{exit found}'
+          fi
