@@ -9,6 +9,8 @@ Materiály ke školení AI pro Městské muzeum a galerii Břeclav.
 | **Claude** (aplikace Claude se záložkou Code) | [Pracovni-pamet-muzeum.zip](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/Pracovni-pamet-muzeum.zip) + [návod PDF](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/navod-pracovni-pamet-muzeum.pdf) |
 | **Codex** (nebo jen běžný ChatGPT) | [Pracovni-pamet-muzeum-codex.zip](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/Pracovni-pamet-muzeum-codex.zip) + [návod PDF](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/navod-pracovni-pamet-muzeum-codex.pdf) |
 
+**Pro všechny:** [Kde najít návody k ChatGPT a Codexu (PDF)](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/kde-najit-navody-chatgpt-codex.pdf) – oficiální odkazy podle témat, tarify a jak dobře zadávat. V Codex balíčku je i ve složce.
+
 Všechny soubory najdeš i na [stránce ke stažení](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/latest) dole v části *Assets*.
 
 ## 2. Rozbal ZIP
