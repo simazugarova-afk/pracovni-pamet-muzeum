@@ -4,14 +4,18 @@ Materiály ke školení AI pro Městské muzeum a galerii Břeclav.
 
 ## 1. Vyber svoji variantu
 
-| Máš… | Stáhni si |
-|---|---|
-| **Claude** (aplikace Claude se záložkou Code) | [Pracovni-pamet-muzeum.zip](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/Pracovni-pamet-muzeum.zip) + [návod PDF](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/navod-pracovni-pamet-muzeum.pdf) + [příběh „Jana a kuchař“ (PDF)](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/pribeh-pracovni-pamet-claude.pdf) |
-| **Codex** (nebo jen běžný ChatGPT) | [Pracovni-pamet-muzeum-codex.zip](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/Pracovni-pamet-muzeum-codex.zip) + [návod PDF](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/navod-pracovni-pamet-muzeum-codex.pdf) + [příběh „Jana a kuchař“ (PDF)](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/pribeh-pracovni-pamet-codex.pdf) |
+PDF se po kliknutí otevře **rovnou tady k prohlédnutí**. ZIP se po kliknutí stáhne.
 
-**Pro všechny:** [Kde najít návody k ChatGPT a Codexu (PDF)](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/kde-najit-navody-chatgpt-codex.pdf) – oficiální odkazy podle témat, tarify a jak dobře zadávat. V Codex balíčku je i ve složce.
+| Máš… | Ke stažení (ZIP) | K prohlédnutí (PDF) |
+|---|---|---|
+| **Claude** (aplikace Claude se záložkou Code) | [Pracovni-pamet-muzeum.zip](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/raw/main/1-claude/Pracovni-pamet-muzeum.zip) | [Návod](1-claude/navod-claude.pdf) · [Příběh „Jana a kuchař“](1-claude/pribeh-claude.pdf) |
+| **Codex** (nebo jen běžný ChatGPT) | [Pracovni-pamet-muzeum-codex.zip](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/raw/main/2-codex/Pracovni-pamet-muzeum-codex.zip) | [Návod](2-codex/navod-codex.pdf) · [Příběh „Jana a kuchař“](2-codex/pribeh-codex.pdf) |
 
-Všechny soubory najdeš i na [stránce ke stažení](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/latest) dole v části *Assets*.
+**Pro všechny:** [Kde najít návody k ChatGPT a Codexu](pro-vsechny/kde-najit-navody-chatgpt-codex.pdf): oficiální odkazy podle témat, tarify a jak dobře zadávat.
+
+**Návod** = podrobný postup krok za krokem. **Příběh** = totéž vyprávěné jako příběh Jany z muzea a jejího kuchaře s krátkou pamětí, pro úplné začátečníky.
+
+Chceš PDF stáhnout? V náhledu klikni vpravo nahoře na ikonu stažení (šipka dolů). Všechny soubory jsou i na [stránce ke stažení](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/latest) v části *Assets*.
 
 ## 2. Rozbal ZIP
 Pravým tlačítkem na soubor → *Extrahovat vše…* → vyber složku, která se zálohuje (OneDrive nebo Dokumenty).
