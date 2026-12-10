@@ -1,27 +1,36 @@
-# Pracovní paměť s Claudem
+# Pracovní paměť s AI
 
 Materiály ke školení AI pro Městské muzeum a galerii Břeclav.
 
-## ⬇️ Stáhněte si 2 soubory
+## 1. Vyber svoji variantu
 
-👉 **[Otevřít stránku ke stažení](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/latest)**. Dole v části *Assets* klikněte na:
+| Máš… | Stáhni si |
+|---|---|
+| **Claude** (aplikace Claude se záložkou Code) | [Pracovni-pamet-muzeum.zip](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/Pracovni-pamet-muzeum.zip) + [návod PDF](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/navod-pracovni-pamet-muzeum.pdf) |
+| **Codex** (nebo jen běžný ChatGPT) | [Pracovni-pamet-muzeum-codex.zip](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/Pracovni-pamet-muzeum-codex.zip) + [návod PDF](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/download/v1.0/navod-pracovni-pamet-muzeum-codex.pdf) |
 
-1. **Pracovni-pamet-muzeum.zip**: složka pro Clauda
-2. **navod-pracovni-pamet-muzeum.pdf**: podrobný návod s obrázky kroků
+Všechny soubory najdeš i na [stránce ke stažení](https://github.com/simazugarova-afk/pracovni-pamet-muzeum/releases/latest) dole v části *Assets*.
 
-## Co udělat (5 kroků)
+## 2. Rozbal ZIP
+Pravým tlačítkem na soubor → *Extrahovat vše…* → vyber složku, která se zálohuje (OneDrive nebo Dokumenty).
 
-1. **Rozbalte ZIP:** pravým tlačítkem na soubor → *Extrahovat vše…* → vyberte složku, která se zálohuje (např. OneDrive nebo Dokumenty).
-2. **Otevřete Claude** → vlevo nahoře záložka **Code**.
-3. Pod polem pro psaní nechte **Local** → klikněte na výběr složky → **Open folder…** → vyberte složku **Pracovní paměť** (tu, ve které je soubor `CLAUDE.md`). **Worktree nechte vypnutý.**
-4. Do pole pro psaní vložte a odešlete:
-   > Přečti ZACNI-TADY.md a proveď mě nastavením.
-5. Odpovězte Claudovi na 8 krátkých otázek. Před každým zápisem potvrdíte **Allow / Povolit**.
+## 3a. Claude
+1. Otevři Claude → vlevo nahoře záložka **Code**.
+2. Pod polem pro psaní nech **Local** → výběr složky → **Open folder…** → vyber složku **Pracovní paměť** (ta s `CLAUDE.md`). **Worktree nech vypnutý.**
+3. Vlož a odešli: *Přečti ZACNI-TADY.md a proveď mě nastavením.*
+4. Odpověz na 8 krátkých otázek a udělej s Claudem první úkol. Před zápisem potvrdíš **Allow / Povolit**.
 
-**Hotovo?** Otevřete novou konverzaci a napište: *„Co o mně víš a jaká máš v pracovní paměti pravidla?“*
+## 3b. Codex
+1. Otevři Codex → přidej nový projekt (**Add new project**, zkratka Ctrl+O) → vyber složku **Pracovní paměť** (ta s `AGENTS.md`). Jen tuhle jednu složku.
+2. V projektu otevři nový chat a odešli: *Proveď mě nastavením.*
+3. Odpověz na 9 krátkých otázek a udělej s Codexem první úkol.
 
-## ⚠️ Do Claude nepatří
-Osobní údaje návštěvníků, dárců a kolegů, hesla, důvěrné smlouvy a informace o zabezpečení budov a sbírek.
+**Jen běžný ChatGPT:** ve složce otevři `start-pro-chat.txt` a postupuj podle něj.
+
+**Hotovo?** V nové konverzaci napiš: *„Co o mně víš a jak máme složku nastavenou?“*
+
+## ⚠️ Do AI nepatří
+Osobní údaje návštěvníků, dárců, kolegů, partnerů a škol, hesla, důvěrné smlouvy a informace o zabezpečení budov a sbírek.
 
 ---
 Lektorka: Simona Zugarová
